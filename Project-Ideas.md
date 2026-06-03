@@ -12,3 +12,4 @@ It would be interesting to offer an implementation alternative from the default 
   *  https://docs.oasis-open.org/pkcs11/pkcs11-spec/v3.1/pkcs11-spec-v3.1.html (To be upgraded to the 3.2 doc once public)
   
 
+UPDATE: 2026/06/03: See https://github.com/latchset/kryoptic/pull/456
