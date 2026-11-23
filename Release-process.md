@@ -1,4 +1,5 @@
 1. Updated all places where the `X.Y.Z` version number is set (Cargo.toml, pakaging, CHANCELOG.md, CI scripts) and create a PR.
+   - remember that rustls-ossl has its own version
 2. Run `./misc/release.sh X.Y.Z` to ensure everything works as expected
    1. Run `cargo login` and `cargo publish --workspace --dry-run` to check all is in order for pushing to crates.io
 3. Merge the PR once all tests pass
